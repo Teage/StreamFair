@@ -1,0 +1,34 @@
+
+
+
+
+
+/* body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+} */
+/* 
+header{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 20px;
+    background-color: #d1afaf;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    margin: auto;
+    width: 70%;
+    max-width: fit-content;
+} */
+
+footer {
+    box-sizing: border-box;
+    padding: 20px;
+    background-color: #d1afaf;
+    text-align: center;
+}

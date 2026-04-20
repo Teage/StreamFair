@@ -1,0 +1,25 @@
+/* Basic Image Gallery Styles */
+
+.image-gallery {
+    display: flex;
+    background-color: brown;
+    margin: 2px;
+    align-content: center;
+    height: 300px; /*Set a fixed height for the gallery */
+    width: auto; /* Allow the width to adjust based on the container */
+    background-position: center; /*Center the background image */
+    background-size: cover; /* Ensure the background image covers the entire gallery area */
+}
+
+.image-gallery img {
+    max-width: 300px;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    display: none; /*Hide the images as we are using them for the slideshow background by JavaScript */
+}
+
+.image-gallery img:hover {
+    transform: scale(1.05);
+}
